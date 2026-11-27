@@ -1,0 +1,835 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HonMex Landscaping | Newark, NJ Lawn Care & Landscaping</title>
+  <meta name="description" content="5.0-star rated landscaping and lawn care in Newark, NJ. Call HonMex Landscaping at (973) 336-2602 for a free quote on lawn maintenance, hardscaping, cleanups, and planting." />
+  <style>
+    :root {
+      --green-dark: #143622;
+      --green-main: #1f5c39;
+      --green-light: #e8f3ec;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --text-dark: #18221c;
+      --text-muted: #526058;
+      --bg-light: #f8faf8;
+      --white: #ffffff;
+      --border: #dce5df;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--green-dark);
+      color: #d1fae5;
+      font-size: 0.875rem;
+      padding: 8px 0;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Navbar */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 72px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--green-dark);
+    }
+
+    .logo-badge {
+      background: var(--green-main);
+      color: var(--white);
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--green-main);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-green {
+      background: var(--green-main);
+      color: var(--white);
+    }
+
+    .btn-green:hover {
+      background: var(--green-dark);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, rgba(20, 54, 34, 0.93), rgba(31, 92, 57, 0.88)),
+        url("https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      color: var(--white);
+      padding: 84px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .stars {
+      color: #fbbf24;
+      letter-spacing: 1px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.125rem;
+      color: #e2f1e8;
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: #d1fae5;
+    }
+
+    .hero-card {
+      background: var(--white);
+      color: var(--text-dark);
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.22);
+    }
+
+    .hero-card h2 {
+      font-size: 1.35rem;
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+
+    .hero-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--text-dark);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: 2px solid var(--green-main);
+      border-color: transparent;
+    }
+
+    .form-status {
+      display: none;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 8px;
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-light);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 48px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--green-main);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      color: var(--green-dark);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* Services Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .card:hover {
+      box-shadow: 0 12px 24px rgba(20, 54, 34, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      background: var(--green-light);
+      color: var(--green-main);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: var(--green-dark);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Why Choose Us */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .photo-box {
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .checklist {
+      list-style: none;
+      margin-top: 20px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .checklist li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .check-badge {
+      background: var(--green-main);
+      color: var(--white);
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 0.8rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Reviews */
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-text {
+      font-size: 0.97rem;
+      color: var(--text-dark);
+      margin: 12px 0 18px;
+      font-style: italic;
+    }
+
+    .reviewer {
+      font-weight: 700;
+      color: var(--green-dark);
+      font-size: 0.92rem;
+    }
+
+    .reviewer span {
+      display: block;
+      font-weight: 500;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+
+    /* Info & Hours */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .info-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .info-box h3 {
+      color: var(--green-dark);
+      margin-bottom: 16px;
+      font-size: 1.25rem;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .hours-table td {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .hours-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+
+    .contact-item {
+      margin-bottom: 16px;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.6px;
+    }
+
+    .contact-item a,
+    .contact-item p {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: var(--green-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 64px 20px;
+    }
+
+    .cta-banner h2 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 12px;
+    }
+
+    .cta-banner p {
+      color: #d1fae5;
+      max-width: 580px;
+      margin: 0 auto 26px;
+      font-size: 1.05rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #0e2618;
+      color: #a7c4b3;
+      padding: 28px 0;
+      font-size: 0.9rem;
+    }
+
+    footer .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .split-grid,
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container">
+      <span>Serving Newark, NJ &amp; Surrounding Areas • Free Estimates</span>
+      <a href="tel:9733362602"><strong>Call or Text: (973) 336-2602</strong></a>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-badge">HM</span>
+        <span>HonMex Landscaping</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Hours &amp; Location</a>
+      </nav>
+      <a href="tel:9733362602" class="btn btn-green">Call (973) 336-2602</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="rating-pill">
+          <span class="stars">★★★★★</span>
+          <span>5.0 Rating on Google • Newark, NJ</span>
+        </div>
+        <h1>Dependable Lawn Care &amp; Landscaping in Newark, NJ</h1>
+        <p>
+          From crisp weekly mowing and shrub trimming to stone walkways and full yard cleanups, HonMex Landscaping keeps your property clean, healthy, and looking its best—at fair, upfront prices.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:9733362602" class="btn btn-primary">Call (973) 336-2602</a>
+          <a href="#services" class="btn btn-outline">View Our Services</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Fast, Free Quotes</span>
+          <span>✓ Polite &amp; Punctual Crew</span>
+          <span>✓ Zero Debris Left Behind</span>
+        </div>
+      </div>
+
+      <!-- Quick Quote Card -->
+      <div class="hero-card" id="quote">
+        <h2>Request a Free Quote</h2>
+        <p>Tell us what your yard needs and we'll get right back to you.</p>
+        <form id="quoteForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="(973) 555-0199" required />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service">
+              <option value="Lawn Care & Mowing">Lawn Care &amp; Weekly Mowing</option>
+              <option value="Seasonal Yard Clean-Up">Seasonal Yard Clean-Up</option>
+              <option value="Shrub & Bush Removal">Shrub &amp; Bush Trimming / Removal</option>
+              <option value="Hardscaping & Walkways">Hardscaping (Walkways &amp; Patios)</option>
+              <option value="Plant & Sod Installation">Plant, Flower &amp; Sod Installation</option>
+              <option value="Other Landscaping Project">Other Landscaping Project</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="details">Project Details (Optional)</label>
+            <textarea id="details" rows="2" placeholder="Front & backyard mowing, bush trimming, cleanup..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Free Quote Request</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">What We Do</div>
+        <h2>Landscaping Services Built Around Your Property</h2>
+        <p>Residential and commercial yard care across Newark—done neatly, on schedule, and without pushing unnecessary extras.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">🌿</div>
+          <h3>Lawn Care &amp; Maintenance</h3>
+          <p>Consistent mowing, crisp sidewalk edging, trimming, seeding, and seasonal fertilization to keep your grass thick and green.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🧹</div>
+          <h3>Seasonal Yard Clean-Ups</h3>
+          <p>Spring and fall leaf removal, brush clearing, storm debris haul-away, and full property resets so your yard looks spotless.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">✂️</div>
+          <h3>Shrub, Bush &amp; Tree Trimming</h3>
+          <p>Clean shaping for overgrown hedges and full shrub or bush removal—including grading and leveling problem areas.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🧱</div>
+          <h3>Hardscaping &amp; Walkways</h3>
+          <p>Upgrade your curb appeal and outdoor living space with custom stone walkways, edging, and durable patio installations.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌺</div>
+          <h3>Plant &amp; Mulch Installation</h3>
+          <p>Fresh mulch beds, flowers, shrubs, and sod installation tailored to thrive in New Jersey's seasons.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Garden &amp; Lawn Pest Control</h3>
+          <p>Protect your lawn, shrubs, and garden beds from damaging pests so your outdoor space stays healthy all year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section-alt" id="about">
+    <div class="container split-grid">
+      <div class="photo-box">
+        <img src="https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=1000&q=80" alt="Freshly mowed and edged residential lawn" />
+      </div>
+      <div>
+        <div class="eyebrow">Why Newark Calls Us First</div>
+        <h2 style="font-size: 2rem; color: var(--green-dark); margin-bottom: 14px;">Honest Pricing, Neat Results, and Service You Can Count On</h2>
+        <p style="color: var(--text-muted);">
+          When you hire HonMex Landscaping, you work directly with a local Newark team that shows up on time, listens to what you actually want, and leaves your property cleaner than we found it.
+        </p>
+        <ul class="checklist">
+          <li>
+            <span class="check-badge">✓</span>
+            <div><strong>No Pushy Upsells:</strong> We listen to your goals and quote fairly for the exact work your yard needs.</div>
+          </li>
+          <li>
+            <span class="check-badge">✓</span>
+            <div><strong>Punctual &amp; Courteous:</strong> We respect your schedule, communicate clearly, and finish jobs efficiently.</div>
+          </li>
+          <li>
+            <span class="check-badge">✓</span>
+            <div><strong>Spotless Cleanup Every Visit:</strong> Grass clippings, trimmed branches, and debris are completely cleared before we leave.</div>
+          </li>
+          <li>
+            <span class="check-badge">✓</span>
+            <div><strong>5.0-Star Local Reputation:</strong> Backed by 100% 5-star reviews from homeowners right here in Newark.</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Reviews -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">5.0 ★ Google Rating</div>
+        <h2>What Newark Homeowners Say About HonMex</h2>
+        <p>Real feedback from local customers who trust us with their yards.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"From the first phone call they were polite, professional, and actually listened to what I wanted instead of pushing expensive extras."</p>
+          </div>
+          <div class="reviewer">Sheri C. <span>Verified Google Review</span></div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Our yard looks amazing. The service we have received is always professional and on time. The yard is left with bushes trimmed and lawn edged and cut with no debris left behind. Fast, affordable and the owner always is courteous and has a smile."</p>
+          </div>
+          <div class="reviewer">Barbara Smith <span>Verified Google Review</span></div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Removed shrubs, bushes &amp; leveled section of property to allow better access to vehicles in driveway. Applied grass seed &amp; peat moss. Did overall cleanup of remainder of back yard. Job was done quick &amp; neat. Prices are fair."</p>
+          </div>
+          <div class="reviewer">BTJ Smith <span>Verified Google Review</span></div>
+     <!-- Hours & Contact -->
+  <section class="section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Get In Touch</div>
+        <h2>Hours &amp; Newark Location</h2>
+        <p>Call today to schedule your free estimate or set up ongoing lawn maintenance.</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <strong>Direct Phone</strong>
+            <a href="tel:9733362602">(973) 336-2602</a>
+          </div>
+          <div class="contact-item">
+            <strong>Newark Address</strong>
+            <p>206 N 12th St, Newark, NJ 07107</p>
+          </div>
+          <div class="contact-item">
+            <strong>Service Area</strong>
+            <p>Newark, East Orange &amp; Surrounding Essex County Communities</p>
+          </div>
+          <a href="tel:9733362602" class="btn btn-green" style="margin-top: 8px;">Call Now for a Free Quote</a>
+        </div>
+
+        <div class="info-box">
+          <h3>Business Hours</h3>
+          <table class="hours-table">
+            <tr><td>Monday</td><td>7:00 AM – 5:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>7:00 AM – 5:00 PM</td></tr>
+            <tr><td>Wednesday</td><td>7:00 AM – 5:00 PM</td></tr>
+            <tr><td>Thursday</td><td>7:00 AM – 5:00 PM</td></tr>
+            <tr><td>Friday</td><td>7:00 AM – 5:00 PM</td></tr>
+            <tr><td>Saturday</td><td>7:00 AM – 4:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <div class="cta-banner">
+    <div class="container">
+      <h2>Ready to Make Your Yard Look Its Best?</h2>
+      <p>Call HonMex Landscaping today for a fast, fair, no-pressure quote on your property.</p>
+      <a href="tel:9733362602" class="btn btn-primary">Call (973) 336-2602 Now</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <span>© 2026 HonMex Landscaping • 206 N 12th St, Newark, NJ 07107</span>
+      <a href="tel:9733362602">(973) 336-2602</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("quoteForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const details = document.getElementById("details").value.trim();
+
+      const msg =
+        "Hi HonMex Landscaping! My name is " + name +
+        " (" + phone + "). I'd like a free quote for: " + service +
+        (details ? ". Details: " + details : ".");
+
+      const statusBox = document.getElementById("formStatus");
+      statusBox.style.display = "block";
+      statusBox.innerHTML =
+        'Thanks, ' + name + '! Opening your text app to send your quote request to <strong>(973) 336-2602</strong>—or <a href="tel:9733362602" style="text-decoration:underline;">tap here to call now</a>.';
+
+      window.location.href = "sms:9733362602?&body=" + encodeURIComponent(msg);
+    });
+  </script>
+
+</body>
+        </html>
